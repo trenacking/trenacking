@@ -24,7 +24,7 @@ I'm open to roles in **AI automation, prompt engineering, Power Platform develop
 
 ## Certifications
 
-- Microsoft Power Platform Fundamentals (PL-900) program, NPower
+- **Microsoft Certified: Power Platform Fundamentals** (PL-900)
 
 ---
 
